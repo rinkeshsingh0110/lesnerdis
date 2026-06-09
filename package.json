@@ -1,0 +1,10 @@
+{
+  "name": "les-nereides",
+  "version": "1.0.0",
+  "description": "Les Néréides Official Store - Static Website",
+  "private": true,
+  "scripts": {
+    "build": "echo 'Static site - no build required'",
+    "start": "npx serve ."
+  }
+}
